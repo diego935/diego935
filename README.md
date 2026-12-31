@@ -22,10 +22,10 @@ $ neofetch
 
 ### Selected Projects
 
-- **[flight-data-cuda](https://github.com/diego935/flight-data-cuda)** — GPU-accelerated filtering engine processing millions of flight records with an interactive web interface. `CUDA` `C` `Web`
-- **[2d-platformer-rl](https://github.com/diego935/2d-platformer-rl)** — Custom 2D platformer built from scratch alongside a Reinforcement Learning agent trained to solve it autonomously. `Python` `PyTorch` `RL`
-- **[pneumonia-cnn](https://github.com/diego935/pneumonia-cnn)** — Convolutional Neural Network pipeline for automated pneumonia detection on chest X-ray imagery. `Python` `PyTorch` `CNN`
-- **[eurosat-classification](https://github.com/diego935/eurosat-classification)** — Deep Learning models for land-use and land-cover classification on EuroSAT satellite imagery. `Python` `Deep Learning`
+- **[flight-data-cuda](https://github.com/diego935/cuda-azure-flight-analysis)** — GPU-accelerated filtering engine processing millions of flight records with an interactive web interface. `CUDA` `C` `Web`
+- **[2d-platformer-rl](https://github.com/diego935/rl-platformer-agent)** — Custom 2D platformer built from scratch alongside a Reinforcement Learning agent trained to solve it autonomously. `Python` `PyTorch` `RL`
+- **[pneumonia-cnn](https://github.com/diego935/chest-xray-pneumonia-ml)** — Convolutional Neural Network pipeline for automated pneumonia detection on chest X-ray imagery. `Python` `PyTorch` `CNN`
+- **[eurosat-classification](https://github.com/diego935/eurosat-cnn-optimization)** — Deep Learning models for land-use and land-cover classification on EuroSAT satellite imagery. `Python` `Deep Learning`
 
 ### Stack
 
